@@ -1,0 +1,13 @@
+prefix=/Users/rubentamang/Desktop/Login_and_Signup/venv
+exec_prefix=/Users/rubentamang/Desktop/Login_and_Signup/venv
+libdir=/Users/rubentamang/Desktop/Login_and_Signup/venv/lib
+sharedlibdir=/Users/rubentamang/Desktop/Login_and_Signup/venv/lib
+includedir=/Users/rubentamang/Desktop/Login_and_Signup/venv/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
